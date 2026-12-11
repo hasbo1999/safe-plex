@@ -31,8 +31,8 @@ def check_nemesis_data():
     assert parser.get("nemesis", "name") == "SAFE PLEX"
     assert parser.get("nemesis", "types") == "application,service"
     assert parser.get("nemesis", "type") == "application,service"
-    assert parser.get("nemesis", "models") == "cvev_us,neev_us,neev23_us"
-    assert parser.get("nemesis", "os") == "CVEV.USA.0000.V015.012.260507"
+    assert parser.get("nemesis", "models") == "cvev_us,neev_us,neev23_us,nq5hev_us"
+    assert parser.get("nemesis", "os") == "CVEV.USA.0000.V015.012.260507,*.260507"
     assert parser.get("nemesis", "depends") == "!plex.geekd4dlabs.compat-test"
     assert len(parser.get("nemesis", "short-desc")) <= 64, "NEMESIS rejects short-desc over 64 chars"
     assert len(parser.get("nemesis", "detailed-desc")) <= 256, \

@@ -1,4 +1,7 @@
-# SAFE PLEX for Kia/Hyundai Gen5W
+# SAFE PLEX for Kia/Hyundai Gen5W — 2023 Kia Sportage Fork (`nq5hev_us`)
+
+> [!IMPORTANT]
+> **Fork for 2023 Kia Sportage Hybrid (`nq5hev_us` / `260507`):** Fork of [geekd4d-labs/safe-plex](https://github.com/geekd4d-labs/safe-plex) with `nq5hev_us` and `*.260507` added to the NEMESIS package compatibility metadata (`package/src/NEMESIS.data`, `tools/build_safe_plex.py`, `tools/test_safe_plex.py`). The fail-closed **Park Guard** (`safe-plex-guard`) is completely unchanged.
 
 > [!CAUTION]
 > **PARKED USE ONLY.** SAFE PLEX is designed only for a fully stopped vehicle in Park. Video use may be restricted or illegal in your jurisdiction, including where this was developed. Do not remove, weaken, or bypass its Park safeguards. You are responsible for lawful and safe use.
